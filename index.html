@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valo Partners Media | Premier Creative & Media Agency</title>
+  <meta name="description" content="Elevate your brand with Valo Partners Media. We specialize in high-end Video Editing, Graphic Design, Website Creation, Digital Marketing, Social Media, and Cinematic Ad Shoots.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- --- TOAST NOTIFICATIONS --- -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- --- HEADER & NAVIGATION --- -->
+  <header id="mainHeader">
+    <div class="container nav-container">
+      <a href="#home" class="logo-link">
+        <img src="assets/logo.jpg" alt="Valo Partners Media Logo" class="logo-img">
+        <div class="logo-text">
+          <span>Valo Partners</span>
+          <span class="logo-sub">Media</span>
+        </div>
+      </a>
+      
+      <ul class="nav-links">
+        <li class="nav-item active"><a href="#home">Home</a></li>
+        <li class="nav-item"><a href="#portfolio">Our Work</a></li>
+        <li class="nav-item"><a href="#contact">Contact</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <a href="tel:+919284945632" class="btn-contact">
+          <i class="fa-solid fa-phone"></i>
+          <span>Call Us</span>
+        </a>
+        <button class="btn-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li class="mobile-nav-item active"><a href="#home">Home</a></li>
+      <li class="mobile-nav-item"><a href="#portfolio">Our Work</a></li>
+      <li class="mobile-nav-item"><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="https://wa.me/919284945632" target="_blank" class="btn-cta-whatsapp" style="margin-top: auto;">
+      <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+    </a>
+  </div>
+
+  <!-- --- HERO SECTION --- -->
+  <section class="hero-section" id="home">
+    <div class="container text-center">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <i class="fa-solid fa-star"></i> Creative & Production Agency
+        </div>
+        <h1 class="hero-title">
+          Elevate Your Digital Presence <br>
+          <span class="gold-gradient-text">Valo Partners Media</span>
+        </h1>
+        <p class="hero-desc">
+          We craft stunning visual assets, build robust digital environments, and run growth campaigns that turn attention into revenue. Explore our expertise.
+        </p>
+        <div class="hero-buttons">
+          <a href="#portfolio" class="btn-primary">View Portfolio</a>
+          <a href="#contact" class="btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+
+      <!-- Shortcuts / Services Navigation Grid -->
+      <div class="shortcuts-grid">
+        <!-- 1. Video Editing -->
+        <div class="shortcut-card" onclick="app.navigateToTab(0)">
+          <div class="shortcut-num">01</div>
+          <div>
+            <div class="shortcut-icon-wrapper">
+              <i class="fa-solid fa-video"></i>
+            </div>
+            <h3 class="shortcut-title">Video Editing</h3>
+            <p class="shortcut-desc">Premium pacing, cinematic sound design, dynamic color grades, and storytelling cuts.</p>
+          </div>
+          <span class="shortcut-link">View Projects <i class="fa-solid fa-arrow-right-long"></i></span>
+        </div>
+
+        <!-- 2. Graphic Design -->
+        <div class="shortcut-card" onclick="app.navigateToTab(1)">
+          <div class="shortcut-num">02</div>
+          <div>
+            <div class="shortcut-icon-wrapper">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <h3 class="shortcut-title">Graphic Design</h3>
+            <p class="shortcut-desc">Bespoke brand identities, marketing collateral, premium templates, and digital assets.</p>
+          </div>
+          <span class="shortcut-link">View Projects <i class="fa-solid fa-arrow-right-long"></i></span>
+        </div>
+
+        <!-- 3. Website Creation -->
+        <div class="shortcut-card" onclick="app.navigateToTab(2)">
+          <div class="shortcut-num">03</div>
+          <div>
+            <div class="shortcut-icon-wrapper">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3 class="shortcut-title">Website Creation</h3>
+            <p class="shortcut-desc">Fast, responsive, pixel-perfect frontend development with curated UI animations.</p>
+          </div>
+          <span class="shortcut-link">View Projects <i class="fa-solid fa-arrow-right-long"></i></span>
+        </div>
+
+        <!-- 4. Digital Marketing -->
+        <div class="shortcut-card" onclick="app.navigateToTab(3)">
+          <div class="shortcut-num">04</div>
+          <div>
+            <div class="shortcut-icon-wrapper">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3 class="shortcut-title">Digital Marketing</h3>
+            <p class="shortcut-desc">Performance campaigns, funnel optimization, search ads, and analytics-backed scaling.</p>
+          </div>
+          <span class="shortcut-link">View Projects <i class="fa-solid fa-arrow-right-long"></i></span>
+        </div>
+
+        <!-- 5. Social Media Management -->
+        <div class="shortcut-card" onclick="app.navigateToTab(4)">
+          <div class="shortcut-num">05</div>
+          <div>
+            <div class="shortcut-icon-wrapper">
+              <i class="fa-solid fa-hashtag"></i>
+            </div>
+            <h3 class="shortcut-title">Social Media</h3>
+            <p class="shortcut-desc">Visual curations, cohesive aesthetics, audience growth campaigns, and daily management.</p>
+          </div>
+          <span class="shortcut-link">View Projects <i class="fa-solid fa-arrow-right-long"></i></span>
+        </div>
+
+        <!-- 6. Ad Shoot / Cinematic -->
+        <div class="shortcut-card" onclick="app.navigateToTab(5)">
+          <div class="shortcut-num">06</div>
+          <div>
+            <div class="shortcut-icon-wrapper">
+              <i class="fa-solid fa-clapperboard"></i>
+            </div>
+            <h3 class="shortcut-title">Ad Shoot</h3>
+            <p class="shortcut-desc">High-production shoots, professional camera work, script setups, and commercial ads.</p>
+          </div>
+          <span class="shortcut-link">View Projects <i class="fa-solid fa-arrow-right-long"></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- STATS SECTION --- -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-num">150<span class="plus">+</span></div>
+          <div class="stat-title">Projects Delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">50<span class="plus">+</span></div>
+          <div class="stat-title">Happy Clients</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">99<span class="plus">%</span></div>
+          <div class="stat-title">Retention Rate</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">12<span class="plus">+</span></div>
+          <div class="stat-title">Creative Talents</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- PORTFOLIO TAB SYSTEM SECTION --- -->
+  <section class="portfolio-section section-padding" id="portfolio">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Explore Excellence</span>
+        <h2 class="section-title">Creative Portfolio</h2>
+        <p class="section-desc">Filter through our high-performance services and view case studies, media reels, and digital assets we have created.</p>
+      </div>
+
+      <!-- Tab Buttons Selector -->
+      <div class="tabs-control-wrapper">
+        <div class="tabs-list" role="tablist">
+          <button class="tab-trigger active" role="tab" id="tab-0" onclick="app.setActiveTab(0)">Video Editing</button>
+          <button class="tab-trigger" role="tab" id="tab-1" onclick="app.setActiveTab(1)">Graphic Design</button>
+          <button class="tab-trigger" role="tab" id="tab-2" onclick="app.setActiveTab(2)">Website Creation</button>
+          <button class="tab-trigger" role="tab" id="tab-3" onclick="app.setActiveTab(3)">Digital Marketing</button>
+          <button class="tab-trigger" role="tab" id="tab-4" onclick="app.setActiveTab(4)">Social Media</button>
+          <button class="tab-trigger" role="tab" id="tab-5" onclick="app.setActiveTab(5)">Ad Shoot</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Portfolio Grid Container -->
+      <div class="portfolio-grid" id="portfolioGrid">
+        <!-- Rendered dynamically via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CINEMATIC HIGHLIGHT BANNER --- -->
+  <section class="cinematic-banner">
+    <img src="assets/logo.jpg" alt="Cinematic Studio Background" class="cinematic-banner-bg">
+    <div class="cinematic-banner-overlay"></div>
+    <div class="container text-center">
+      <div class="cinematic-content">
+        <span class="cinematic-tag">Cinematic Commercials</span>
+        <h2 class="cinematic-title">Ad Shoots That Convert</h2>
+        <p class="cinematic-desc">
+          We script, cast, light, shoot, and direct commercial assets designed to introduce products, tell stories, and drive substantial consumer actions.
+        </p>
+        <a href="#contact" class="btn-primary" style="background: linear-gradient(135deg, var(--gold-primary) 0%, var(--gold-hover) 100%);">Book a Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CTA & CONTACT CENTER SECTION --- -->
+  <section class="cta-section section-padding" id="contact">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-text-content">
+          <span class="cta-subtitle">Let's Collaborate</span>
+          <h2 class="cta-title">Ready to work with Valo Partners?</h2>
+          <p class="cta-desc">
+            Reach out via phone, email, or launch a direct WhatsApp discussion. Let us discuss how we can expand your creative resources and fuel user growth.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a href="https://wa.me/919284945632" target="_blank" class="btn-cta-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+          <a href="mailto:valopartners.media@gmail.com" class="btn-cta-email">
+            <i class="fa-solid fa-envelope"></i> Email: valopartners.media@gmail.com
+          </a>
+          <a href="tel:+919284945632" class="btn-cta-email" style="background: transparent; color: var(--white); border-color: rgba(255,255,255,0.2);">
+            <i class="fa-solid fa-phone"></i> Call: +91 9284945632
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo-link">
+            <img src="assets/logo.jpg" alt="Valo Partners Media Logo" class="logo-img">
+            <div class="logo-text">
+              <span>Valo Partners</span>
+              <span class="logo-sub">Media</span>
+            </div>
+          </a>
+          <p class="footer-about">
+            A premium full-service digital agency focused on content production, visual graphics, conversion web systems, and scaling performance marketing operations.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Our Work Portfolio</a></li>
+            <li><a href="#contact">Start a Project</a></li>
+            <li><a href="javascript:void(0)" onclick="app.openLoginModal()">Admin Access</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contact Us</h4>
+          
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="footer-contact-label">Email Address</span>
+              <a href="mailto:valopartners.media@gmail.com" class="footer-contact-value">valopartners.media@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="footer-contact-label">Phone Hotline</span>
+              <a href="tel:+919284945632" class="footer-contact-value">+91 9284945632</a>
+            </div>
+          </div>
+          
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <span class="footer-contact-label">Office Hours</span>
+              <span class="footer-contact-value">Mon - Sat: 10:00 AM - 7:00 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Valo Partners Media. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="javascript:void(0)" onclick="app.openLoginModal()" class="btn-admin-portal">
+            <i class="fa-solid fa-lock"></i> Admin Portal
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- FLOATING WHATSAPP CHAT WIDGET --- -->
+  <div class="floating-whatsapp-widget" id="whatsappWidget">
+    <div class="whatsapp-tooltip">Chat with us!</div>
+    <a href="https://wa.me/919284945632" target="_blank" class="whatsapp-bubble" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- --- MODAL: ADMIN LOGIN --- -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title"><i class="fa-solid fa-shield-halved"></i> Admin Login</h3>
+        <button class="btn-modal-close" onclick="app.closeLoginModal()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <form id="loginForm" onsubmit="app.handleLogin(event)">
+          <div class="form-group">
+            <label class="form-label" for="adminPassword">Enter Admin Password</label>
+            <input type="password" id="adminPassword" class="form-control" placeholder="••••••••••••" required>
+          </div>
+          <button type="submit" class="btn-form-submit">Verify Credentials</button>
+          <div class="form-message" id="loginMessage"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- MODAL: ADMIN DASHBOARD --- -->
+  <div class="modal-overlay" id="dashboardModal">
+    <div class="modal-container modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title"><i class="fa-solid fa-circle-user"></i> Admin Dashboard</h3>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <button class="btn-admin-logout" onclick="app.handleLogout()">Log Out</button>
+          <button class="btn-modal-close" onclick="app.closeDashboardModal()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="admin-dashboard-container">
+          
+          <div class="admin-grid">
+            <!-- 1. Add New Item Form -->
+            <div class="admin-card">
+              <h4 class="admin-card-title">Add Portfolio Item</h4>
+              <form id="uploadForm" onsubmit="app.handleUpload(event)">
+                
+                <div class="form-group">
+                  <label class="form-label" for="itemCategory">Category Tab</label>
+                  <select id="itemCategory" class="form-control" required>
+                    <option value="0">Video Editing</option>
+                    <option value="1">Graphic Design</option>
+                    <option value="2">Website Creation</option>
+                    <option value="3">Digital Marketing</option>
+                    <option value="4">Social Media Management</option>
+                    <option value="5">Ad Shoot / Cinematic</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="itemTitle">Item Title</label>
+                  <input type="text" id="itemTitle" class="form-control" placeholder="E.g., Nike Ad Campaign" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="itemDesc">Short Description</label>
+                  <textarea id="itemDesc" class="form-control" placeholder="Details about what you created..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Media Source Type</label>
+                  <div class="form-tab-buttons">
+                    <button type="button" class="form-tab-btn active" id="btnSourceFile" onclick="app.toggleSourceType('file')">Upload File</button>
+                    <button type="button" class="form-tab-btn" id="btnSourceLink" onclick="app.toggleSourceType('link')">External URL</button>
+                  </div>
+                </div>
+
+                <!-- Input Type A: File Upload -->
+                <div class="form-group" id="groupSourceFile">
+                  <label class="form-label">Select Image or Video File</label>
+                  <div class="file-upload-wrapper">
+                    <label class="file-upload-label" for="itemFile">
+                      <i class="fa-solid fa-cloud-arrow-up"></i>
+                      <span>Click to upload file</span>
+                      <div class="file-name-preview" id="fileNamePreview">No file chosen</div>
+                    </label>
+                    <input type="file" id="itemFile" class="file-upload-input" accept="image/*,video/*" onchange="app.handleFileSelect(event)">
+                  </div>
+                </div>
+
+                <!-- Input Type B: External Link -->
+                <div class="form-group" id="groupSourceLink" style="display: none;">
+                  <label class="form-label" for="itemLink">Media URL (Image or Embedded Video URL)</label>
+                  <input type="url" id="itemLink" class="form-control" placeholder="https://youtube.com/embed/... or image url">
+                </div>
+
+                <button type="submit" class="btn-form-submit">Add to Portfolio</button>
+                <div class="form-message" id="uploadMessage"></div>
+              </form>
+            </div>
+
+            <!-- 2. Manage Items List -->
+            <div class="admin-card">
+              <h4 class="admin-card-title">Manage Portfolio Items</h4>
+              <div class="form-group">
+                <label class="form-label" for="filterCategory">Filter by Category</label>
+                <select id="filterCategory" class="form-control" onchange="app.refreshAdminList()">
+                  <option value="all">All Categories</option>
+                  <option value="0">Video Editing</option>
+                  <option value="1">Graphic Design</option>
+                  <option value="2">Website Creation</option>
+                  <option value="3">Digital Marketing</option>
+                  <option value="4">Social Media Management</option>
+                  <option value="5">Ad Shoot / Cinematic</option>
+                </select>
+              </div>
+              <div class="admin-items-list" id="adminItemsList">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- JAVASCRIPT SYSTEM --- -->
+  <script src="app.js"></script>
+</body>
+</html>
